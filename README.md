@@ -36,12 +36,3 @@ Run:
 python3 caseA_coursework_analysis.py
 ```
 
-## Outputs
-
-Running the script generates:
-
-- `caseA_coursework_report.md`
-- `caseA_outputs/scenario_summary.csv`
-- `caseA_outputs/ev_event_summary.csv`
-- `caseA_outputs/verification_summary.json`
-- figure files in `caseA_outputs/`
